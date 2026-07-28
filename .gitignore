@@ -1,0 +1,33 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# --- Virtual environments ---
+.venv/
+venv/
+bibliovenv/
+Bibenv/
+
+# --- Generated ETL output (reproducible: python etl_demo/standardize_all.py) ---
+etl_demo/output/
+
+# --- Editors / OS ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Large raw exports kept locally, not distributed ---
+# Only the four collections used by the test suite are versioned.
+sources/PubMed/
+sources/Scopus/
+sources/Web_of_Science/
+sources/Cochrane/
+sources/Lens/
+sources/samples/
+sources/new/COCHRANE/
+sources/new/THE LENS/
+sources/new/PUBMED/BiblioshinyReport-*.xlsx
