@@ -26,8 +26,36 @@ def get_data(input, database, df, reset_callback=None):
         author = input.author()
         
         try:
+            # Route every supported source through the ETL pipeline
+            # (single entry point, mapping-dictionary driven, validated
+            # output). Unsupported source/format pairs keep using the
+            # legacy per-column formatting flow below.
+            if all(is_supported(source, f["name"]) for f in file):
+                frames = [
+                    convert2df(
+                        f["datapath"],
+                        source,
+                        file_type=os.path.splitext(f["name"])[1],
+                    )
+                    for f in file
+                ]
+                if len(frames) == 1:
+                    data = frames[0]
+                else:
+                    # Recompute the SR key on the merged frame so the
+                    # duplicate-suffix logic sees all records at once.
+                    data = pd.concat(frames, ignore_index=True)
+                    data = add_calculated_fields(data.drop(columns=["SR", "SR_FULL"], errors="ignore"))
+                df.set(data)
+                if reset_callback:
+                    reset_callback()
+                text = ui.p(
+                    f"{database}'s file(s) standardized successfully by the ETL pipeline! "
+                    f"{len(file)} file(s) processed and validated. "
+                    f"The dataset contains {df.get().shape[0]} rows and {df.get().shape[1]} columns."
+                )
             # Check if multiple files are selected
-            if len(file) > 1:
+            elif len(file) > 1:
                 # Process multiple files
                 json = process_multiple_files(file, source, author)
                 df.set(pd.read_json(StringIO(json)))
