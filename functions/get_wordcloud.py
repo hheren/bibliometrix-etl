@@ -60,7 +60,16 @@ def get_wordcloud(df, ngram, num_of_words_wc, field_wc, file_upload_terms_wc, fi
     colors = [c for c in mcolors.CSS4_COLORS.values() if is_legible_on_white(c)]
     
     sorted_words = sorted(word_frequencies.items(), key=lambda x: x[1], reverse=True)
-    center_word = sorted_words[0][0]  
+
+    if not sorted_words:
+        # Some sources legitimately lack the selected field (e.g. Dimensions
+        # exports carry no author keywords): render a placeholder node
+        # instead of failing on an empty ranking.
+        G.add_node("(no terms)", label="No terms available for the selected field",
+                   title="The selected field is empty in this dataset",
+                   color="rgba(0,0,0,0)",
+                   font={"size": 30, "color": "gray", "strokeWidth": 1, "face": "Arial"},
+                   x=0, y=0)
 
     compact_radius = radius * 0.6
 
