@@ -107,7 +107,7 @@ collections of 153–1329 records.
 ## Roadmap
 
 - [ ] Convert the demo scripts into a `pytest` suite; add CI
-- [ ] Additional sources — Lens, Cochrane, Scopus BibTeX, WoS CIW, Dimensions CSV
+- [ ] Additional sources — Lens CSV, Cochrane TXT, Scopus BibTeX, WoS BibTeX
 - [ ] Retrieve records directly from the OpenAlex and PubMed E-utilities APIs
       (cursor pagination, rate limiting, retry) reusing the same transform phase
 - [ ] Extend coverage from the ten selected functions to all 43
