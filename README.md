@@ -17,10 +17,22 @@ functions with missing columns and `NaN` values.
 
 This repository adds an **Extract → Transform → Derive → Validate** pipeline behind a
 single entry point, `convert2df(filepath, source)` — the role played by `convert2df()`
-in the R version of bibliometrix. Raw exports from **Scopus (CSV)**, **Dimensions
-(XLSX/CSV)**, **PubMed (TXT/MEDLINE)** and **Web of Science (TXT/CIW)** are standardized
-into one validated schema, so the analytical functions no longer need to know where the
-data came from.
+in the R version of bibliometrix. Raw exports are standardized into one validated
+schema, so the analytical functions no longer need to know where the data came from.
+
+### Supported inputs
+
+| Database | Formats | Test collection |
+|---|---|---|
+| Scopus | `.csv` | 200 records |
+| Dimensions | `.xlsx`, `.csv` | 500 records |
+| PubMed | `.txt` (MEDLINE) | 1329 records |
+| Web of Science | `.txt`, `.ciw` | 153 records |
+
+Every standardized frame carries the same 35 columns, 24 of them mandatory. Sources
+outside this table — Lens and Cochrane exports, BibTeX files — are detected by
+`is_supported()` and transparently fall back to the original ingestion path, so no
+previously working upload is broken.
 
 ## The problem, measured
 
