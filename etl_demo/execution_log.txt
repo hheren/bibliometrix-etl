@@ -1,0 +1,41 @@
+INFO bibliometrix.etl: SCOPUS: standardized 200/200 records into 35 columns
+INFO bibliometrix.etl: DIMENSIONS: standardized 500/500 records into 35 columns
+INFO bibliometrix.etl: PUBMED: standardized 1329/1329 records into 35 columns
+INFO bibliometrix.etl: WEB_OF_SCIENCE: standardized 153/153 records into 35 columns
+========================================================================
+ETL pipeline execution evidence — Base Level
+========================================================================
+
+### SOURCE: scopus | file: sources/new/SCOPUS/scopus_collection.csv
+  rows=200  cols=35  validation=OK
+  stats: {'rows': 200, 'columns': 35, 'year_range': [2017, 2025], 'empty_AU': 0}
+  mandatory columns missing: none
+  sample AU: ['LIM WM', 'KUMAR S', 'DONTHU N']
+  sample SR: LIM WM, 2024, J BUS RES
+  CSV round-trip: /Users/hasan/Desktop/adsız klasör 3/bibliometrix-python/etl_demo/output/scopus_standard.csv -> reload validation OK
+
+### SOURCE: dimensions | file: sources/Dimensions/Dimensions.xlsx
+  rows=500  cols=35  validation=OK
+  stats: {'rows': 500, 'columns': 35, 'year_range': [2022, 2024], 'empty_AU': 0}
+  mandatory columns missing: none
+  sample AU: ['SOHDA M', 'YOKOBORI T', 'KIMURA A', 'KOSAKA T', 'YOSHIDA K', 'HAKAMADA K', 'NATSUGOE S', 'TAKETOMI A', 'SAEKI H', 'SHIRABE K', 'KUWANO H']
+  sample SR: SOHDA M, 2022, SURGERY TODAY
+  CSV round-trip: /Users/hasan/Desktop/adsız klasör 3/bibliometrix-python/etl_demo/output/dimensions_standard.csv -> reload validation OK
+
+### SOURCE: pubmed | file: sources/new/PUBMED/pubmed-coronaryhe-set.txt
+  rows=1329  cols=35  validation=OK
+  stats: {'rows': 1329, 'columns': 35, 'year_range': [1994, 2014], 'empty_AU': 10}
+  mandatory columns missing: none
+  sample AU: ['GARCÍA-MOLL X', 'BARDAJÍ A', 'ALONSO J', 'BUENO H']
+  sample SR: GARCÍA-MOLL X, 2007, REV ESP CARDIOL
+  CSV round-trip: /Users/hasan/Desktop/adsız klasör 3/bibliometrix-python/etl_demo/output/pubmed_standard.csv -> reload validation OK
+
+### SOURCE: wos | file: sources/new/WOS/WoS_collection.txt
+  rows=153  cols=35  validation=OK
+  stats: {'rows': 153, 'columns': 35, 'year_range': [2017, 2025], 'empty_AU': 0}
+  mandatory columns missing: none
+  sample AU: ['ARIA M', 'CUCCURULLO C']
+  sample SR: ARIA M, 2017, J INFORMETR
+  CSV round-trip: /Users/hasan/Desktop/adsız klasör 3/bibliometrix-python/etl_demo/output/wos_standard.csv -> reload validation OK
+
+All sources standardized. Files in etl_demo/output/

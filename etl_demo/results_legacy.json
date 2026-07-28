@@ -1,0 +1,50 @@
+{
+  "wos": {
+    "get_annual_production": "OK",
+    "get_average_citations": "OK",
+    "get_relevant_sources": "OK",
+    "get_bradford_law": "OK",
+    "get_relevant_authors": "OK",
+    "get_lotka_law": "OK",
+    "get_wordcloud[DE]": "OK",
+    "get_wordcloud[TI]": "OK",
+    "get_frequent_words[DE]": "OK",
+    "get_treemap[ID]": "OK",
+    "get_treemap[DE]": "OK",
+    "get_relevant_affiliations[C1]": "OK",
+    "get_relevant_affiliations[AU_UN]": "OK"
+  },
+  "scopus": {
+    "__conversion__": "FAIL: invalid literal for int() with base 10: 'Suppl 2'"
+  },
+  "dimensions": {
+    "get_annual_production": "OK",
+    "get_average_citations": "OK",
+    "get_relevant_sources": "OK",
+    "get_bradford_law": "OK",
+    "get_relevant_authors": "OK",
+    "get_lotka_law": "OK",
+    "get_wordcloud[DE]": "OK",
+    "get_wordcloud[TI]": "OK",
+    "get_frequent_words[DE]": "OK",
+    "get_treemap[ID]": "OK",
+    "get_treemap[DE]": "OK",
+    "get_relevant_affiliations[C1]": "OK",
+    "get_relevant_affiliations[AU_UN]": "OK"
+  },
+  "pubmed": {
+    "get_annual_production": "OK",
+    "get_average_citations": "OK",
+    "get_relevant_sources": "OK",
+    "get_bradford_law": "OK",
+    "get_relevant_authors": "OK",
+    "get_lotka_law": "OK",
+    "get_wordcloud[DE]": "OK",
+    "get_wordcloud[TI]": "OK",
+    "get_frequent_words[DE]": "OK",
+    "get_treemap[ID]": "OK",
+    "get_treemap[DE]": "OK",
+    "get_relevant_affiliations[C1]": "OK",
+    "get_relevant_affiliations[AU_UN]": "OK"
+  }
+}
