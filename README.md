@@ -116,4 +116,5 @@ collections of 153–1329 records.
 ## License
 
 GNU General Public License v2.0 or later — the same terms as the upstream project.
-See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
+The license text is in [LICENSE](LICENSE), the upstream copyright notice in
+[COPYRIGHT](COPYRIGHT), and the list of changes made here in [NOTICE.md](NOTICE.md).

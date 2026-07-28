@@ -52,7 +52,8 @@ This repository as a whole remains licensed under the **GNU General Public Licen
 v2.0 or later**, the same terms as the upstream project. The added files carry the
 same license.
 
-[LICENSE](LICENSE) carries the upstream copyright notice and grant, preserved
-verbatim, followed by the full text of the GNU General Public License v2.0 —
-which section 1 of that license requires to be distributed with the program, and
-which the upstream repository did not include.
+* [LICENSE](LICENSE) — the full text of the GNU General Public License v2.0.
+  Section 1 of that license requires it to be distributed with the program; the
+  upstream repository did not include it, so it is added here.
+* [COPYRIGHT](COPYRIGHT) — the upstream copyright notice and grant, preserved
+  verbatim from the file that upstream shipped as `LICENSE`.
