@@ -67,7 +67,7 @@ def get_wordcloud(df, ngram, num_of_words_wc, field_wc, file_upload_terms_wc, fi
         # instead of failing on an empty ranking.
         G.add_node("(no terms)", label="No terms available for the selected field",
                    title="The selected field is empty in this dataset",
-                   color="rgba(0,0,0,0)",
+                   color="rgba(0,0,0,0)", size=10,
                    font={"size": 30, "color": "gray", "strokeWidth": 1, "face": "Arial"},
                    x=0, y=0)
 
