@@ -52,4 +52,5 @@ This repository as a whole remains licensed under the **GNU General Public Licen
 v2.0 or later**, the same terms as the upstream project. The added files carry the
 same license.
 
-Full text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+The full text of the license is distributed with this program in [COPYING](COPYING);
+[LICENSE](LICENSE) carries the upstream copyright notice and grant, preserved verbatim.
